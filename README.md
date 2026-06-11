@@ -1,2 +1,13 @@
-# crud-java
-Sistema CRUD em Java com JDBC e MySQL para gerenciamento de atendentes.
+Projeto CRUD desenvolvido em Java utilizando JDBC e MySQL.
+
+Funcionalidades:
+- Inserir atendente
+- Consultar atendente
+- Alterar atendente
+- Excluir atendente
+- Listar atendentes
+
+Tecnologias:
+- Java
+- JDBC
+- MySQL
